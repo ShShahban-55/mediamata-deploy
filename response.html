@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فحص الآثار الجانبية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background: #F4F6F6; display: flex; justify-content: center; padding: 40px 20px; }
+        .container { max-width: 550px; width: 100%; background: white; padding: 40px; border-radius: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+        .header { text-align: center; margin-bottom: 30px; font-size: 2.2em; color: #2D8B83; font-weight: 700; }
+        input[type="text"] { width: 100%; padding: 18px; border: 1px solid #E0E0E0; border-radius: 15px; margin-bottom: 20px; outline: none; font-family: 'Cairo'; box-sizing: border-box; text-align: left; font-size: 16px; color: #333; background: #FFF; }
+        button { width: 100%; padding: 16px; background: #4D8B83; color: white; border: none; border-radius: 15px; cursor: pointer; font-weight: 700; font-family: 'Cairo'; font-size: 18px; transition: 0.3s; }
+        button:hover { background: #3d6e68; }
+        .results-section { margin-top: 40px; }
+        .results-header { color: #4D8B83; font-weight: 700; font-size: 1.2em; margin-bottom: 20px; display: flex; align-items: center; }
+        .result-card { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; background: #FFF; border: 1px solid #F0F0F0; border-radius: 18px; margin-bottom: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+        .badge { color: white; padding: 6px 25px; border-radius: 25px; font-size: 0.9em; font-weight: 700; min-width: 80px; text-align: center; }
+        .warning-text { color: #856404; background: #fff3cd; padding: 15px; border-radius: 15px; margin-top: 20px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">💊 الآثار الجانبية</div>
+        <form method="post">
+            <input type="text" name="drug_name" placeholder="ادخل المادة الفعالة (مثلاً Aspirin)" value="Aspirin" required>
+            <button type="submit">فحص الأعراض الجانبية</button>
+        </form>
+        
+        
+        <div class="results-section">
+            <div class="results-header">نتائج الفحص للمادة: Aspirin</div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">غثيان</span>
+                <span class="badge" style="background-color: #f57c00">شائع</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">نزيف</span>
+                <span class="badge" style="background-color: #f57c00">شائع</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">ألم البطن</span>
+                <span class="badge" style="background-color: #f57c00">شائع</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">صداع</span>
+                <span class="badge" style="background-color: #2D8B83">نادر</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">إسهال</span>
+                <span class="badge" style="background-color: #2D8B83">نادر</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">قيء</span>
+                <span class="badge" style="background-color: #2D8B83">نادر</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">دوخة</span>
+                <span class="badge" style="background-color: #2D8B83">نادر</span>
+            </div>
+            
+            <div class="result-card">
+                <span class="side-effect-name">إعياء</span>
+                <span class="badge" style="background-color: #2D8B83">نادر</span>
+            </div>
+            
+        </div>
+        
+    </div>
+</body>
+</html>
